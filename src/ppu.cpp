@@ -114,6 +114,7 @@ PPU::PPU(NES& nes)
     , _frame_buffer{std::make_unique<uint8_t[]>(0x2D000)}
     , _current_x{0x0000}
     , _current_y{0x0000}
+    , _frame_ready{false}
     , _rendering_enabled{false}
     , _rendering_enabled_delayed{false}
     , _prevent_vertical_blank{false}
